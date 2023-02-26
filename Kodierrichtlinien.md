@@ -4,11 +4,10 @@
 1. Als Sprache ist bevorzugt Deutsch zu verwenden. Falls englisch besser geeignet oder aussagekräftiger ist, dann auch englisch (z.B. get- und set- Funktionen). Bei allen Bezeichnern und Texten (insbesondere in Strings und Kommentaren) muss auf eine ordentliche Rechtschreibung und Grammatik geachtet werden. Nutzt dazu ggf. Plugins oder andere Hilfsmittel.
 2. Allgemeines zu Bezeichnern:
 	- Für alle diese Bezeichner gilt ein Zeichenlimit von 30 Zeichen für die Benennung
-	- Mehrere Wörter innerhalb eines Bezeichners sind mit Unterstrichen zu trennen
-	- Bezeichner sind stets mit Kleinbuchstaben zu schreiben (z.B. Variablenname: v_my_variable)
+	- Mehrere Wörter innerhalb eines Bezeichners sind im camelCase zu formatieren
+	- Bezeichner sind stets mit Kleinbuchstaben zu schreiben (z.B. Variablenname: v_MyVariable)
 	- Bezeichner müssen möglichst aussagekräftig gewählt werden
-3. Spezifisches zu den jeweiligen Bezeichnern:
-	- **Packages**-Bezeichner müssen immer passend zu den vorhandenen Funktionen gewählt werden (z.B. bestellungen) zusätzlich muss das Projektkürzel als Präfix (z.B. pa_ = Projektarbeit) und als Suffix _pkg verwendet werden
+als Präfix (z.B. pa_ = Projektarbeit) und als Suffix _pkg verwendet werden
 	- **Variablen**-Bezeichner müssen mit dem Präfix v_ beginnen
 	- **Parameter**-Bezeichner müssen mit dem Präfix p_ beginnen
 	- **Subquery**-Bezeichner, egal ob als With-Statement oder innerhalb einer Query müssen den Präfix local_ haben und es ist immer das Schlüsselwort "as" zu verwenden
@@ -30,7 +29,6 @@
 	    ,[...]
 	);
 	```
-8. Definition von Funktionen nie außerhalb eines Packages, sondern immer einem passenden Package zugeordnet.
 11. Einrückung
 	- Es muss stets eine Einrückung per Tab erfolgen, nicht durch Leerzeichen.
 	- Jeder Block (begin-end, select-from, if-elsif-else, usw.) muss eine Ebene weiter eingerückt werden. Dies verbessert die Lesbarkeit des Codes enorm und macht die Blöcke im Editor "klappbar". (siehe nächstes Beispiel)
@@ -54,7 +52,7 @@
 ## Regeln zu Kommentaren
 1. Allgemeine Kommentare
 	- Jede Prozedur und Funktion erhält einen Kommentarblock zur Beschreibung, dieser nennt sich DOC-String. (siehe nächstes Beispiel)
-	- Im Code fest hinterlegte Zahlen (Magic Numbers) müssen kommentiert werden.
+	- Im Code fest hinterlegte Zahlen (Magic Numbers) **müssen kommentiert** werden.
 	- Komplexe Logiken müssen kommentiert werden, damit sich der Sinn auch noch nach längerer Zeit schnell erschließen lässt.
 	- Verzweigungsabfragen sollen (wo nötig) kommentiert werden, um schnell die richtige Verzweigung zu finden.
 2. Arbeiten mit Todo-Tree-Kommentaren, um einfacher Überblick zu bekommen und zu behalten:
@@ -69,7 +67,6 @@
 		- Zeitstempel der Erstellung und aller Änderungen sind stets vom aktuellen Autor zu befüllen
 		- Die zugehörige Action muss beschreiben, was geändert wurde
 		- Parameter-Beschreibung: Was kann bzw. muss übergeben und dabei eingehalten werden. Für was wird der Parameter im Kontext der Funktionslogik verwendet
-		- Angabe aller verwendeter Settings und deren Zweck
 		- Angabe aller Exception und deren Fehlerbehandlung
 		- Sollte ein Abschnitt nicht relevant sein, dann darf dieser nicht gelöscht werden. Stattdessen muss angegeben werden, dass es zu diesem Abschnitt nichts gibt. So ist es einfacher zu erkennen, dass nichts vergessen wurde.
 
