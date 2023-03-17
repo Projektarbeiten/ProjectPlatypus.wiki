@@ -4,7 +4,7 @@
 1. Als Sprache ist bevorzugt Deutsch zu verwenden. Falls englisch besser geeignet oder aussagekräftiger ist, dann auch englisch (z.B. get- und set- Funktionen). Bei allen Bezeichnern und Texten (insbesondere in Strings und Kommentaren) muss auf eine ordentliche Rechtschreibung und Grammatik geachtet werden. Nutzt dazu ggf. Plugins oder andere Hilfsmittel.
 2. Allgemeines zu Bezeichnern:
 	- Für alle diese Bezeichner gilt ein Zeichenlimit von 30 Zeichen für die Benennung
-	- Mehrere Wörter innerhalb eines Bezeichners sind im camelCase zu formatieren
+	- Mehrere Wörter innerhalb eines Bezeichners sind im camelCase zu formatieren (html und php in Kebab Case)
 	- Bezeichner sind stets mit Kleinbuchstaben zu schreiben (z.B. Variablenname: v_MyVariable)
 	- Bezeichner müssen möglichst aussagekräftig gewählt werden
 als Präfix (z.B. pa_ = Projektarbeit) und als Suffix _pkg verwendet werden
